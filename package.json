@@ -1,0 +1,21 @@
+{
+  "name": "richtech-tuning-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static website and print business card for Richtech Tuning & Harness Repair.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "generate:card": "node scripts/generate-card.mjs",
+    "verify": "node scripts/verify-site.mjs && node scripts/verify-qr.mjs",
+    "package": "node scripts/package-site.mjs"
+  },
+  "dependencies": {
+    "jsqr": "^1.4.0",
+    "pdfkit": "^0.15.2",
+    "pngjs": "^7.0.0",
+    "qrcode": "^1.5.4",
+    "svg-to-pdfkit": "^0.1.8",
+    "tar": "^7.4.3"
+  }
+}
