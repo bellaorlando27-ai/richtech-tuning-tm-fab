@@ -1,7 +1,7 @@
 import { createWriteStream } from "node:fs";
 import { mkdir } from "node:fs/promises";
 import { resolve } from "node:path";
-import tar from "tar";
+import * as tar from "tar";
 
 await mkdir("site-package", { recursive: true });
 const archive = resolve("site-package/richtech-tuning-site.tar");
