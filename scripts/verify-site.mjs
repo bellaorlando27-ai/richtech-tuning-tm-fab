@@ -1,27 +1,18 @@
-import { readFile } from "node:fs/promises";
-
-const html = await readFile("dist/index.html", "utf8");
-const js = await readFile("dist/script.js", "utf8");
-
-const checks = [
-  ["tel link", html.includes('href="tel:+13055480196"')],
-  ["mailto address", html.includes("mailto:Mr4rotor@icloud.com")],
-  ["English headline", html.includes("Precision Tuning. Clean Wiring. Serious Performance.")],
-  ["Spanish headline", html.includes("Calibracion precisa. Cableado limpio. Rendimiento serio.")],
-  ["Instagram profile", html.includes("https://www.instagram.com/rompe_calle_miami/")],
-  ["Directions link", html.includes("google.com/maps/search")],
-  ["Language toggle", html.includes("data-set-lang") && js.includes("setLanguage")],
-  ["Email request fallback", js.includes("mailto:Mr4rotor@icloud.com")],
-  ["No false sent state", !html.toLowerCase().includes("request sent") && !js.toLowerCase().includes("request sent")]
-];
-
-const failed = checks.filter(([, ok]) => !ok);
-
-if (failed.length) {
-  for (const [name] of failed) {
-    console.error("Failed:", name);
-  }
-  process.exit(1);
-}
-
-console.log("Website content checks passed.");
+import { readFile } from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const html = await readFile('dist/index.html', 'utf8');
+const js = await readFile('dist/script.js', 'utf8');
+assert.ok(html.includes('tel:+19083990291'));
+assert.ok(html.includes('4555 Old Military Trail'));
+assert.ok(html.includes('33417'));
+assert.ok(html.includes('https://www.instagram.com/tm__fab/'));
+assert.ok(html.includes('Custom fabrication'));
+assert.ok(html.includes('Done on premises.'));
+assert.ok(html.includes('tm-fab.png'));
+assert.ok(js.includes('showModal()'));
+assert.ok(html.includes('https://www.instagram.com/rompe_calle_miami/'));
+assert.ok(!/Richtech|305-548|Okeechobee|Mr4rotor|33407/i.test(html + js));
+const schema = JSON.parse(html.match(/<script type="application\/ld\+json">\s*([\s\S]*?)<\/script>/)[1]);
+assert.equal(schema.name, 'TM Fab');
+assert.equal(schema.telephone, '+19083990291');
+console.log('TM Fab branding, contact details, schema and contact actions verified.');

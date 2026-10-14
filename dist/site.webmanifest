@@ -1,8 +1,8 @@
 {
-  "name": "Richtech Tuning & Harness Repair",
-  "short_name": "Richtech",
+  "name": "TM Fab",
+  "short_name": "TM Fab",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#080909",
-  "theme_color": "#b6ff1f"
+  "theme_color": "#d5292f"
 }
