@@ -396,27 +396,16 @@ h2 {
   text-decoration: none;
 }
 
-.reel-visual {
-  min-height: 128px;
+.reel-thumb {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center;
+  margin-bottom: 1rem;
   border: 1px solid rgba(255,255,255,.12);
   border-radius: 8px;
-  background:
-    linear-gradient(90deg, transparent 0 18%, rgba(255,255,255,.08) 18% 19%, transparent 19% 37%, rgba(255,255,255,.07) 37% 38%, transparent 38%),
-    radial-gradient(circle at 64% 38%, rgba(182,255,31,.35), transparent 19%),
-    #0c0e0e;
-  position: relative;
-  overflow: hidden;
-}
-
-.reel-visual::after {
-  content: "REEL";
-  position: absolute;
-  right: .75rem;
-  bottom: .65rem;
-  color: var(--green);
-  font-weight: 900;
-  letter-spacing: .12em;
-  font-size: .76rem;
+  background: #0c0e0e;
 }
 
 .meta {
