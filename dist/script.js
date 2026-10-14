@@ -2,6 +2,21 @@ const html = document.documentElement;
 const buttons = [...document.querySelectorAll("[data-set-lang]")];
 const form = document.querySelector("#service-form");
 const year = document.querySelector("#year");
+const contactDialog = document.querySelector("#contact-dialog");
+document.querySelectorAll('.cta-row a, .mobile-contact-bar a').forEach((link) => {
+  link.addEventListener("click", (event) => {
+    event.preventDefault();
+    const isCall = link.getAttribute("href").startsWith("tel:");
+    contactDialog.dataset.mode = isCall ? "call" : "service";
+    document.querySelector("#dialog-title").textContent = isCall ? "Call Richtech" : "Request Service";
+    contactDialog.showModal();
+  });
+});
+contactDialog.querySelector(".dialog-close").addEventListener("click", () => contactDialog.close());
+contactDialog.addEventListener("click", (event) => {
+  const bounds = contactDialog.getBoundingClientRect();
+  if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) contactDialog.close();
+});
 
 const setLanguage = (lang) => {
   html.dataset.lang = lang;
