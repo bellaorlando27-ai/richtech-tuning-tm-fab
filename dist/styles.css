@@ -347,11 +347,70 @@ h2 {
 }
 
 .card {
-  min-height: 260px;
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  min-height: 340px;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
   padding: 1.2rem;
   border: 1px solid var(--line);
   border-radius: 8px;
-  background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.025));
+  background: #101213;
+  box-shadow: 0 18px 58px rgba(0,0,0,.28);
+  transition: border-color .18s ease, transform .18s ease, box-shadow .18s ease;
+}
+
+.card::before,
+.card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.card::before {
+  z-index: -2;
+  background-image: var(--card-image);
+  background-position: var(--card-position, center);
+  background-size: cover;
+  filter: saturate(1.08) contrast(1.06);
+  transform: scale(1.02);
+  transition: transform .28s ease, filter .28s ease;
+}
+
+.card::after {
+  z-index: -1;
+  background:
+    linear-gradient(180deg, rgba(8,9,9,.08) 0%, rgba(8,9,9,.44) 45%, rgba(8,9,9,.91) 100%),
+    linear-gradient(90deg, rgba(8,9,9,.7), rgba(8,9,9,.22) 58%, rgba(8,9,9,.12));
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(182,255,31,.52);
+  box-shadow: 0 24px 70px rgba(0,0,0,.36);
+}
+
+.card:hover::before {
+  filter: saturate(1.16) contrast(1.08);
+  transform: scale(1.06);
+}
+
+.card--wiring {
+  --card-image: url("/assets/services/service-wiring.jpg");
+  --card-position: center;
+}
+
+.card--efi {
+  --card-image: url("/assets/services/service-efi.jpg");
+  --card-position: center;
+}
+
+.card--holley {
+  --card-image: url("/assets/services/service-holley.jpg");
+  --card-position: center;
 }
 
 .card-number {
@@ -361,19 +420,30 @@ h2 {
   height: 42px;
   margin-bottom: 1.5rem;
   border-radius: 8px;
-  background: rgba(182,255,31,.12);
+  border: 1px solid rgba(182,255,31,.35);
+  background: rgba(8,9,9,.62);
   color: var(--green);
   font-weight: 900;
+  backdrop-filter: blur(8px);
 }
 
 .card h3 {
+  max-width: 15rem;
   font-size: 1.3rem;
   line-height: 1.15;
+  text-shadow: 0 2px 18px rgba(0,0,0,.74);
 }
 
 .card p,
 .gallery-card p {
   color: var(--muted);
+}
+
+.card p {
+  max-width: 22rem;
+  margin-bottom: 0;
+  color: rgba(247,247,242,.82);
+  text-shadow: 0 2px 18px rgba(0,0,0,.72);
 }
 
 .gallery-grid {
