@@ -16,8 +16,8 @@ document.querySelectorAll('.cta-row a, .mobile-contact-bar a').forEach(link => {
     const isCall = link.getAttribute('href').startsWith('tel:');
     dialog.dataset.mode = isCall ? 'call' : 'service';
     document.querySelector('#dialog-title').textContent = html.lang === 'es'
-      ? (isCall ? 'Llamar a TM Fab' : 'Solicitar servicio')
-      : (isCall ? 'Call TM Fab' : 'Request Service');
+      ? (isCall ? 'Rich Tech Tuning and TM Fab' : 'Solicitar servicio')
+      : (isCall ? 'Rich Tech Tuning and TM Fab' : 'Request Service');
     dialog.showModal();
   });
 });
