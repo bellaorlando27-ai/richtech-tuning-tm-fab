@@ -1,5 +1,6 @@
 import { readFile, access } from 'node:fs/promises';
 import assert from 'node:assert/strict';
+import { runInNewContext } from 'node:vm';
 const html = await readFile('dist/index.html', 'utf8');
 const js = await readFile('dist/script.js', 'utf8');
 assert.ok(html.includes('tel:+19083990291'));
@@ -24,4 +25,18 @@ assert.equal((html.match(/class="service-card"/g) || []).length, 4);
 for (const match of html.matchAll(/(?:src|href)="(\/assets\/[^"?]+)"/g)) await access('dist' + match[1]);
 assert.ok(html.includes('id="gallery-dialog"'));
 assert.ok(html.includes('data-contact="appointment"'));
-console.log('Branding, both business contacts, six work photos, four services and local assets verified.');
+const galleryScope = { window: {} };
+runInNewContext(await readFile('dist/gallery-data.js', 'utf8'), galleryScope);
+const galleryItems = galleryScope.window.richTechGallery;
+assert.equal(galleryItems.length, 21);
+assert.equal(new Set(galleryItems.map(item => item.id)).size, galleryItems.length);
+assert.equal(galleryItems.filter(item => item.file).length, 15);
+for (const item of galleryItems) {
+  assert.ok(item.title && item.es && item.alt);
+  assert.ok(['wiring', 'efi', 'engines', 'fabrication', 'builds'].includes(item.category));
+  await access('dist' + item.full);
+  await access('dist' + item.thumb);
+}
+assert.ok(html.includes('id="portfolio-grid"'));
+assert.equal((html.match(/data-gallery-filter=/g) || []).length, 6);
+console.log('Branding, contacts, 21 gallery photos, 15 uploaded images, category filters and local assets verified.');
