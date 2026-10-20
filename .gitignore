@@ -1,2 +1,5 @@
 card/
 site-package/
+node_modules/
+.env
+.env.*

@@ -1,6 +1,6 @@
-# Richtech Tuning & Harness Repair
+# Rich Tech Tuning and TM Fab
 
-Static website, QR assets, and print-ready business card for Richtech Tuning & Harness Repair.
+Static business website for Rich Tech Tuning and TM Fab in West Palm Beach, Florida. Includes bilingual content, services, contact links, and a categorized work gallery with full-size photo viewing.
 
 ## Commands
 
@@ -12,7 +12,7 @@ Static website, QR assets, and print-ready business card for Richtech Tuning & H
 
 ## Media Notes
 
-The Instagram profile `@rompe_calle_miami` is publicly visible, but its media should not be copied from temporary Instagram CDN URLs. The site uses verified public reel links and neutral visual panels until the owner supplies approved local media files. Replace the gallery entries in `dist/index.html` and add optimized files under `dist/assets/media/` when approved footage is available.
+Gallery entries are maintained in `dist/gallery-data.js`. Optimized uploaded photos and thumbnails are in `dist/assets/gallery/`; existing Instagram work images retain links to their original posts. Business logos and photography remain the property of their respective owners.
 
 ## Contact Verification
 
