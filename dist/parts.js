@@ -3,6 +3,8 @@
   const grid = document.querySelector('#parts-grid');
   const search = document.querySelector('#parts-search');
   const more = document.querySelector('#parts-more');
+  const turboPreview = document.querySelector('#turbo-preview');
+  const turboVideo = document.querySelector('#turbo-video');
   const filters = [...document.querySelectorAll('[data-parts-filter]')];
   const categories = { turbo: ['Turbo & boost', 'Turbo y presion'], suspension: ['Suspension', 'Suspension'], management: ['Engine management', 'Gestion de motor'], wiring: ['Harnesses', 'Arneses'] };
   const text = (en, es) => document.documentElement.lang === 'es' ? es : en;
@@ -36,6 +38,8 @@
   });
 
   function render() {
+    turboPreview.hidden = category !== 'turbo';
+    if (turboPreview.hidden) turboVideo.pause();
     const query = search.value.trim().toLowerCase();
     const matches = parts.filter(part => (category === 'all' || category === part.category) && [part.brand, part.name, ...part.description, ...part.note, ...categories[part.category]].join(' ').toLowerCase().includes(query));
     grid.replaceChildren();

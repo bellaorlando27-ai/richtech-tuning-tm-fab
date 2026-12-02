@@ -76,6 +76,10 @@
         <button type="button" data-parts-filter="management" aria-pressed="false" data-en="Engine management" data-es="Gestion de motor">Engine management</button>
         <button type="button" data-parts-filter="wiring" aria-pressed="false" data-en="Harnesses" data-es="Arneses">Harnesses</button>
       </div><label class="parts-search"><i data-lucide="search"></i><span class="sr-only" data-en="Search parts" data-es="Buscar piezas">Search parts</span><input id="parts-search" type="search" placeholder="Search parts" autocomplete="off" aria-label="Search parts"></label></div>
+      <div class="turbo-preview" id="turbo-preview" hidden>
+        <h3 id="turbo-video-title" data-en="Turbo & boost preview" data-es="Vista previa de turbo y presion">Turbo &amp; boost preview</h3>
+        <div class="turbo-video-stage"><video id="turbo-video" controls playsinline preload="none" poster="/assets/parts/turbo/video-poster.jpg" width="360" height="640" aria-labelledby="turbo-video-title"><source src="/assets/parts/turbo/product-video.mp4" type="video/mp4"><a href="/assets/parts/turbo/product-video.mp4">Open turbo product video</a></video></div>
+      </div>
       <p class="parts-count" id="parts-count" role="status"></p><div class="parts-grid" id="parts-grid"></div>
       <div id="parts-empty" class="parts-empty" hidden><h3 data-en="No matching parts" data-es="No hay coincidencias">No matching parts</h3><button type="button" class="button outline" id="parts-reset" data-en="Clear filters" data-es="Borrar filtros">Clear filters</button></div>
       <div class="portfolio-more"><button type="button" class="button outline" id="parts-more"><i data-lucide="plus"></i><span data-en="Show more parts" data-es="Ver mas piezas">Show more parts</span></button></div>
