@@ -20,6 +20,7 @@ const setLanguage = lang => {
   document.querySelectorAll('[data-set-lang]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.setLang === lang)));
   renderPortfolio();
   if (gallery.open) showPhoto(galleryIndex);
+  document.dispatchEvent(new Event('site-language-change'));
   try { localStorage.setItem('rich-tech-language', lang); } catch {}
 };
 document.querySelectorAll('[data-set-lang]').forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.setLang)));

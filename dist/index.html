@@ -13,6 +13,7 @@
   <link rel="preload" href="/assets/workshop-hero.png" as="image">
   <link rel="preload" href="/assets/barlow-bold.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/parts.css">
   <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"AutomotiveBusiness","name":"Rich Tech Tuning and TM Fab","telephone":"+19083990291","email":"Mr4rotor@icloud.com","address":{"@type":"PostalAddress","streetAddress":"4555 Old Military Trail","addressLocality":"West Palm Beach","addressRegion":"FL","postalCode":"33417","addressCountry":"US"},"sameAs":["https://www.instagram.com/tm__fab/","https://www.instagram.com/rompe_calle_miami/"],"description":"Automotive tuning, wiring harness repair and custom fabrication done on premises.","contactPoint":[{"@type":"ContactPoint","name":"Rich Tech Tuning","telephone":"+13055480196","email":"Mr4rotor@icloud.com"},{"@type":"ContactPoint","name":"TM Fab","telephone":"+19083990291"}]}
   </script>
@@ -29,6 +30,7 @@
       <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
         <a class="active" href="#top" data-en="Home" data-es="Inicio">Home</a>
         <a href="#services" data-en="Services" data-es="Servicios">Services</a>
+        <a href="#parts" data-en="Parts" data-es="Piezas">Parts</a>
         <a href="#gallery" data-en="Gallery" data-es="Galeria">Gallery</a>
         <a href="#about" data-en="About" data-es="Nosotros">About</a>
         <a href="#contact" data-en="Contact" data-es="Contacto">Contact</a>
@@ -64,6 +66,20 @@
         <button class="service-card" type="button" data-contact="service" data-business="rich" data-service="Haltech and FuelTech"><img src="/assets/services/service-efi.jpg" alt="EFI equipment and engine components" loading="lazy"><span class="service-icon"><i data-lucide="laptop"></i></span><div class="service-copy"><h3 data-en="Haltech & FuelTech EFI installation and tuning" data-es="Instalacion y calibracion EFI Haltech y FuelTech">Haltech &amp; FuelTech EFI installation and tuning</h3><p data-en="EFI installation and tuning for your engine management system." data-es="Instalacion y calibracion de tu sistema de gestion de motor.">EFI installation and tuning for your engine management system.</p></div><i class="service-arrow" data-lucide="chevron-right"></i></button>
         <button class="service-card" type="button" data-contact="service" data-business="rich" data-service="Holley EFI tuning"><img src="/assets/services/service-holley.jpg" alt="Performance engine bay" loading="lazy"><span class="service-icon"><i data-lucide="settings"></i></span><div class="service-copy"><h3 data-en="Holley Terminator X Max & Sniper EFI tuning" data-es="Calibracion EFI Holley Terminator X Max y Sniper">Holley Terminator X Max &amp; Sniper EFI tuning</h3><p data-en="Tuning support for Holley Terminator X Max and Sniper systems." data-es="Calibracion para sistemas Holley Terminator X Max y Sniper.">Tuning support for Holley Terminator X Max and Sniper systems.</p></div><i class="service-arrow" data-lucide="chevron-right"></i></button>
       </div>
+    </section>
+    <section class="parts-section" id="parts" aria-labelledby="parts-title">
+      <div class="parts-heading"><div><p class="eyebrow">Rich Tech Tuning + TM Fab</p><h2 id="parts-title" data-en="Performance parts" data-es="Piezas de rendimiento">Performance parts</h2><span class="red-rule"></span><p data-en="Find the right parts for your build. Contact us for pricing, availability and fitment." data-es="Encuentra piezas para tu proyecto. Consulta precio, disponibilidad y compatibilidad.">Find the right parts for your build. Contact us for pricing, availability and fitment.</p></div><span class="parts-quote" data-en="Sales by direct inquiry" data-es="Ventas por consulta directa">Sales by direct inquiry</span></div>
+      <div class="parts-toolbar"><div class="portfolio-filters parts-filters" role="group" aria-label="Filter parts by category">
+        <button type="button" data-parts-filter="all" aria-pressed="true" data-en="All parts" data-es="Todas">All parts</button>
+        <button type="button" data-parts-filter="turbo" aria-pressed="false" data-en="Turbo & boost" data-es="Turbo y presion">Turbo &amp; boost</button>
+        <button type="button" data-parts-filter="suspension" aria-pressed="false" data-en="Suspension" data-es="Suspension">Suspension</button>
+        <button type="button" data-parts-filter="management" aria-pressed="false" data-en="Engine management" data-es="Gestion de motor">Engine management</button>
+        <button type="button" data-parts-filter="wiring" aria-pressed="false" data-en="Harnesses" data-es="Arneses">Harnesses</button>
+      </div><label class="parts-search"><i data-lucide="search"></i><span class="sr-only" data-en="Search parts" data-es="Buscar piezas">Search parts</span><input id="parts-search" type="search" placeholder="Search parts" autocomplete="off" aria-label="Search parts"></label></div>
+      <p class="parts-count" id="parts-count" role="status"></p><div class="parts-grid" id="parts-grid"></div>
+      <div id="parts-empty" class="parts-empty" hidden><h3 data-en="No matching parts" data-es="No hay coincidencias">No matching parts</h3><button type="button" class="button outline" id="parts-reset" data-en="Clear filters" data-es="Borrar filtros">Clear filters</button></div>
+      <div class="portfolio-more"><button type="button" class="button outline" id="parts-more"><i data-lucide="plus"></i><span data-en="Show more parts" data-es="Ver mas piezas">Show more parts</span></button></div>
+      <noscript><p>For performance parts, call <a href="tel:+13055480196">Rich Tech Tuning: 305-548-0196</a> or <a href="tel:+19083990291">TM Fab: 908-399-0291</a>.</p></noscript>
     </section>
     <section class="work section-band" id="work">
       <div class="section-intro"><h2 data-en="Our work" data-es="Trabajos">Our work</h2><span class="red-rule"></span><p data-en="Real builds. The details that matter." data-es="Proyectos reales. Los detalles importan.">Real builds.<br>The details that matter.</p><a class="button small outline" href="#gallery" id="view-gallery"><span data-en="View full gallery" data-es="Ver galeria">View full gallery</span><i data-lucide="chevron-right"></i></a></div>
@@ -102,5 +118,7 @@
   <script src="/assets/lucide.min.js" defer></script>
   <script src="/gallery-data.js" defer></script>
   <script src="/script.js" defer></script>
+  <script src="/parts-data.js" defer></script>
+  <script src="/parts.js" defer></script>
 </body>
 </html>

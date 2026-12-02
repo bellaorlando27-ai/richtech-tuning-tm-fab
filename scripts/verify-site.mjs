@@ -40,3 +40,26 @@ for (const item of galleryItems) {
 assert.ok(html.includes('id="portfolio-grid"'));
 assert.equal((html.match(/data-gallery-filter=/g) || []).length, 6);
 console.log('Branding, contacts, 21 gallery photos, 15 uploaded images, category filters and local assets verified.');
+const partsScope = { window: {} };
+runInNewContext(await readFile('dist/parts-data.js', 'utf8'), partsScope);
+const parts = partsScope.window.richTechParts;
+assert.equal(parts.length, 21);
+assert.equal(new Set(parts.map(part => part.id)).size, parts.length);
+assert.equal(new Set(parts.flatMap(part => part.images)).size, 29);
+for (const part of parts) {
+  assert.ok(part.name && part.brand && part.category);
+  assert.equal(part.description.length, 2);
+  assert.equal(part.note.length, 2);
+  assert.ok(part.images.length);
+  assert.ok(!('price' in part), 'Unconfirmed pricing must not be published');
+  for (const image of part.images) await access('dist' + image);
+}
+assert.ok(html.includes('id="parts-grid"'));
+assert.equal((html.match(/data-parts-filter=/g) || []).length, 5);
+const partsJs = await readFile('dist/parts.js', 'utf8');
+assert.ok(partsJs.includes('encodeURIComponent'));
+assert.ok(partsJs.includes('sms:'));
+assert.ok(partsJs.includes('mailto:'));
+assert.ok(partsJs.includes('site-language-change'));
+await access('dist/assets/parts/turbo/product-video.mov');
+console.log('21 grouped parts, 29 product photos, bilingual descriptions, filters and contact inquiry links verified.');
