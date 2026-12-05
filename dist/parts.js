@@ -41,7 +41,8 @@
     turboPreview.hidden = category !== 'turbo';
     if (turboPreview.hidden) turboVideo.pause();
     const query = search.value.trim().toLowerCase();
-    const matches = parts.filter(part => (category === 'all' || category === part.category) && [part.brand, part.name, ...part.description, ...part.note, ...categories[part.category]].join(' ').toLowerCase().includes(query));
+    const matches = parts.filter(part => (category === 'all' || category === part.category) && [part.brand, part.name, part.referenceParts || '', ...part.description, ...part.note, ...categories[part.category]].join(' ').toLowerCase().includes(query));
+    if (category === 'turbo') matches.sort((a, b) => Number(Boolean(b.vehicleSpecific)) - Number(Boolean(a.vehicleSpecific)));
     grid.replaceChildren();
     matches.slice(0, limit).forEach(part => {
       const card = element('article', 'part-card');
@@ -107,6 +108,13 @@
       contacts.querySelector('a').focus();
     });
     info.append(inquiry); detail.append(media, info); content.append(detail);
+    if (selected.reference) {
+      const reference = element('div', 'part-manufacturer');
+      reference.append(element('p', '', text('Manufacturer reference kits: ', 'Kits de referencia del fabricante: ') + selected.referenceParts));
+      const source = element('a', '', text('Garrett specifications & fitment', 'Especificaciones y aplicacion Garrett'));
+      source.href = selected.reference; source.target = '_blank'; source.rel = 'noopener';
+      reference.append(source); info.append(reference);
+    }
     const contacts = element('section', 'part-owner-contacts'); contacts.hidden = !contactMode;
     contacts.setAttribute('aria-label', text('Contact the owners about this part', 'Contactar a los propietarios sobre esta pieza'));
     contacts.append(element('h3', '', text('Purchase inquiry', 'Consulta de compra')), element('p', 'part-inquiry-context', text(`Interested in ${selected.name}? Contact the team directly.`, `Te interesa ${selected.name}? Contacta al equipo directamente.`)));

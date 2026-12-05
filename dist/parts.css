@@ -62,6 +62,9 @@
 .part-owner .button{font-size:14px;min-height:44px}
 .part-email,.part-instagram{text-decoration:underline;text-underline-offset:3px}
 .part-video{display:inline-block;font-size:14px;margin-top:22px;color:#b8b8c1;text-decoration:underline}
+.part-manufacturer{margin-top:20px;border-top:1px solid #41424b;padding-top:16px}
+.part-manufacturer p{font-size:14px;overflow-wrap:anywhere;color:#b8b8c1}
+.part-manufacturer a{font-size:15px;text-decoration:underline;text-underline-offset:3px}
 .parts-section :focus-visible,.parts-dialog :focus-visible{outline:2px solid #ff5860;outline-offset:4px}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media(max-width:1200px){.parts-section{padding:36px 28px}.parts-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.parts-toolbar{align-items:stretch;flex-direction:column;gap:0}.parts-search{width:min(420px,100%);margin:0 0 18px}}

@@ -42,10 +42,19 @@ assert.equal((html.match(/data-gallery-filter=/g) || []).length, 6);
 console.log('Branding, contacts, 21 gallery photos, 15 uploaded images, category filters and local assets verified.');
 const partsScope = { window: {} };
 runInNewContext(await readFile('dist/parts-data.js', 'utf8'), partsScope);
+runInNewContext(await readFile('dist/garrett-parts.js', 'utf8'), partsScope);
 const parts = partsScope.window.richTechParts;
-assert.equal(parts.length, 21);
+assert.equal(parts.length, 41);
 assert.equal(new Set(parts.map(part => part.id)).size, parts.length);
-assert.equal(new Set(parts.flatMap(part => part.images)).size, 29);
+assert.equal(new Set(parts.flatMap(part => part.images)).size, 49);
+const garrettParts = parts.filter(part => part.vehicleSpecific);
+assert.equal(garrettParts.length, 20);
+assert.equal(parts.filter(part => part.category === 'turbo').length, 28);
+for (const part of garrettParts) {
+  assert.ok(part.reference.startsWith('https://www.garrettmotion.com/'));
+  assert.ok(part.referenceParts);
+  assert.ok(part.note[0].includes('Manufacturer use restrictions apply'));
+}
 for (const part of parts) {
   assert.ok(part.name && part.brand && part.category);
   assert.equal(part.description.length, 2);
@@ -68,4 +77,4 @@ assert.ok(html.includes('id="turbo-video" controls playsinline preload="none"'))
 assert.ok(html.indexOf('id="turbo-preview"') < html.indexOf('id="parts-grid"'));
 assert.ok(partsJs.includes("turboPreview.hidden = category !== 'turbo'"));
 assert.ok(partsJs.includes('turboVideo.pause()'));
-console.log('21 grouped parts, 29 product photos, bilingual descriptions, filters and contact inquiry links verified.');
+console.log('41 parts, 49 product photos, 20 researched Garrett listings, bilingual descriptions and contact inquiry links verified.');
