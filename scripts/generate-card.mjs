@@ -94,7 +94,7 @@ const backSvg = svgShell(`
   <text x="35" y="114" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff">Mr4rotor@icloud.com</text>
   <text x="35" y="138" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#d9ddd4">4361 Okeechobee Blvd</text>
   <text x="35" y="153" font-family="Arial, Helvetica, sans-serif" font-size="9.5" fill="#d9ddd4">West Palm Beach, FL 33407</text>
-  <text x="35" y="177" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#d9ddd4">@rompe_calle_miami</text>
+  <text x="35" y="177" font-family="Arial, Helvetica, sans-serif" font-size="10" fill="#d9ddd4">@richtech_tunning_llc</text>
   <text x="235" y="57" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="800" fill="#ffffff">Scan to visit our website.</text>
   <g transform="translate(235 69) scale(${qrCardScale})" shape-rendering="crispEdges">
     <rect x="0" y="0" width="${qrTotalModules}" height="${qrTotalModules}" fill="#ffffff"/>

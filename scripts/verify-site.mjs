@@ -13,7 +13,7 @@ assert.ok(html.includes('tm-fab-logo.png'));
 assert.ok(html.includes('richtech-logo.png'));
 assert.ok(!html.includes('/assets/tm-fab.png'));
 assert.ok(js.includes('showModal()'));
-assert.ok(html.includes('https://www.instagram.com/rompe_calle_miami/'));
+assert.ok(html.includes('https://www.instagram.com/richtech_tunning_llc/'));
 assert.ok(html.includes('tel:+13055480196'));
 assert.ok(html.includes('mailto:Mr4rotor@icloud.com'));
 assert.ok(!/Okeechobee|33407/i.test(html + js));

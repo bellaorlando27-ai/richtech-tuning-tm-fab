@@ -121,7 +121,7 @@
     contacts.setAttribute('aria-label', text('Contact the owners about this part', 'Contactar a los propietarios sobre esta pieza'));
     contacts.append(element('h3', '', text('Purchase inquiry', 'Consulta de compra')), element('p', 'part-inquiry-context', text(`Interested in ${selected.name}? Contact the team directly.`, `Te interesa ${selected.name}? Contacta al equipo directamente.`)));
     const businesses = element('div', 'part-owner-grid');
-    [{name:'Rich Tech Tuning',phone:'305-548-0196',tel:'+13055480196',instagram:'rompe_calle_miami',email:'Mr4rotor@icloud.com'}, {name:'TM Fab',phone:'908-399-0291',tel:'+19083990291',instagram:'tm__fab'}].forEach(owner => {
+    [{name:'Rich Tech Tuning',phone:'305-548-0196',tel:'+13055480196',instagram:'richtech_tunning_llc',email:'Mr4rotor@icloud.com'}, {name:'TM Fab',phone:'908-399-0291',tel:'+19083990291',instagram:'tm__fab'}].forEach(owner => {
       const business = element('div', 'part-owner'); business.append(element('h4', '', owner.name));
       const call = element('a', 'part-call', owner.phone); call.href = `tel:${owner.tel}`; call.prepend(icon('phone')); business.append(call);
       const sms = element('a', 'button outline', text('Text about this item', 'Enviar mensaje')); sms.dataset.partSms = owner.tel; sms.append(icon('message-circle')); business.append(sms);
