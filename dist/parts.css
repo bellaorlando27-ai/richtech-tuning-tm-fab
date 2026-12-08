@@ -70,3 +70,5 @@
 @media(max-width:1200px){.parts-section{padding:36px 28px}.parts-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.parts-toolbar{align-items:stretch;flex-direction:column;gap:0}.parts-search{width:min(420px,100%);margin:0 0 18px}}
 @media(max-width:760px){.parts-section{padding:30px 20px}.parts-heading{display:block}.parts-heading h2{font-size:30px}.parts-quote{display:block;padding-top:12px}.parts-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.part-copy{padding:14px}.parts-dialog{padding:24px;width:calc(100% - 24px)}.part-detail{grid-template-columns:1fr;gap:20px}.part-full-image{height:280px}.part-detail-heading h2{font-size:28px}.part-owner-grid{gap:22px}.part-owner .part-call{font-size:20px}}
 @media(max-width:480px){.parts-grid{grid-template-columns:1fr}.part-copy h3{font-size:23px}.parts-dialog{padding:20px}.part-owner-grid{grid-template-columns:1fr}.part-full-image{height:240px}.parts-filters button{font-size:14px}.part-contact-button{width:100%}}
+
+.part-image-caption{position:absolute;left:0;bottom:0;right:42px;background:#000d;color:#ddd;font-size:12px;padding:5px;text-align:left}

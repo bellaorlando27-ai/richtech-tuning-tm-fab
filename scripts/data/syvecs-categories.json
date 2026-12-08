@@ -1,0 +1,50 @@
+[
+  {
+    "name": "GM / Chevrolet",
+    "product_ids": [
+      "gm-lt1-lt4-s7d",
+      "gm-lt1-lt4-s7plus"
+    ]
+  },
+  {
+    "name": "Audi",
+    "product_ids": [
+      "audi-r8-gen2-s12",
+      "audi-rs3-8y1-s7d",
+      "audi-rs3-8y2-s7d"
+    ]
+  },
+  {
+    "name": "Lamborghini",
+    "product_ids": [
+      "lamborghini-huracan-s12"
+    ]
+  },
+  {
+    "name": "McLaren",
+    "product_ids": [
+      "mclaren-570",
+      "mclaren-600lt",
+      "mclaren-650s",
+      "mclaren-720s",
+      "mclaren-mp4-12c"
+    ]
+  },
+  {
+    "name": "Nissan",
+    "product_ids": [
+      "nissan-skyline-r32-r34-s7i",
+      "nissan-r35-gtr-2020-s7plus"
+    ]
+  },
+  {
+    "name": "Standalone ECUs",
+    "product_ids": [
+      "s7plus",
+      "s12",
+      "s7d-4",
+      "s-gdi4",
+      "s7d-8"
+    ]
+  }
+]

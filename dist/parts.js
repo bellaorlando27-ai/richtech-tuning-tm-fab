@@ -41,7 +41,7 @@
     turboPreview.hidden = category !== 'turbo';
     if (turboPreview.hidden) turboVideo.pause();
     const query = search.value.trim().toLowerCase();
-    const matches = parts.filter(part => (category === 'all' || category === part.category) && [part.brand, part.name, part.referenceParts || '', ...part.description, ...part.note, ...categories[part.category]].join(' ').toLowerCase().includes(query));
+    const matches = parts.filter(part => (category === 'all' || category === part.category) && [part.brand, part.name, part.referenceParts || '', part.sku || '', ...part.description, ...part.note, ...categories[part.category]].join(' ').toLowerCase().includes(query));
     if (category === 'turbo') matches.sort((a, b) => Number(Boolean(b.vehicleSpecific)) - Number(Boolean(a.vehicleSpecific)));
     grid.replaceChildren();
     matches.slice(0, limit).forEach(part => {
@@ -49,8 +49,9 @@
       const open = element('button', 'part-image');
       open.type = 'button';
       open.setAttribute('aria-label', text(`View ${part.name}`, `Ver ${part.name}`));
-      const photo = element('img'); photo.src = part.images[0]; photo.alt = `${part.brand} ${part.name}`; photo.loading = 'lazy'; photo.decoding = 'async';
+      const photo = element('img'); photo.src = part.images[0]; photo.alt = part.imageAlt || `${part.brand} ${part.name}`; if (part.imageWidth) { photo.width=part.imageWidth; photo.height=part.imageHeight; } photo.loading = 'lazy'; photo.decoding = 'async';
       open.append(photo, icon('expand'));
+      if (part.imageRole === 'vehicle_reference') open.append(element('span', 'part-image-caption', text('Vehicle fitment illustration', 'Ilustracion de compatibilidad')));
       open.addEventListener('click', () => openPart(part));
       const copy = element('div', 'part-copy');
       copy.append(element('p', 'part-brand', part.brand));
@@ -58,7 +59,7 @@
       const name = element('button', 'part-name', part.name); name.type = 'button'; name.addEventListener('click', () => openPart(part)); heading.append(name);
       copy.append(heading, element('p', 'part-summary', part.description[languageIndex()]), element('p', 'part-category', categories[part.category][languageIndex()]));
       if (part.unconfirmed) copy.append(element('p', 'part-confirm', text('Exact model: confirm with owner', 'Modelo exacto: consulta al propietario')));
-      const buy = element('button', 'button part-inquire'); buy.type = 'button'; buy.append(icon('message-circle'), element('span', '', text('Contact to purchase', 'Contactar para comprar')));
+      const buy = element('button', 'button part-inquire'); buy.type = 'button'; buy.append(icon('message-circle'), element('span', '', part.detailUrl ? text('Request a quote', 'Solicitar cotizacion') : text('Contact to purchase', 'Contactar para comprar')));
       buy.addEventListener('click', () => openPart(part, true));
       copy.append(buy); card.append(open, copy); grid.append(card);
     });
@@ -70,6 +71,7 @@
   }
 
   function openPart(part, inquiry = false) {
+    if (part.detailUrl) { window.location.href = part.detailUrl + (inquiry ? '#quote' : ''); return; }
     selected = part; imageIndex = 0; contactMode = inquiry;
     renderModal(); modal.showModal();
     if (inquiry) content.querySelector('.part-owner-contacts a').focus();

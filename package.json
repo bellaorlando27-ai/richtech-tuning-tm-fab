@@ -7,7 +7,7 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "generate:card": "node scripts/generate-card.mjs",
-    "verify": "node scripts/verify-site.mjs && node scripts/verify-qr.mjs",
+    "verify": "node scripts/verify-site.mjs && node scripts/verify-syvecs.mjs && node scripts/verify-qr.mjs",
     "package": "node scripts/package-site.mjs"
   },
   "dependencies": {

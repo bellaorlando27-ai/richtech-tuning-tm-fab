@@ -1,0 +1,1210 @@
+[
+  {
+    "id": "gm-lt1-lt4-s7d",
+    "slug": "gm-lt1-lt4-s7d",
+    "title": "Syvecs GM LT1 / LT4 S7D Plug-in ECU",
+    "brand": "Syvecs",
+    "vehicle_make": "GM / Chevrolet",
+    "vehicle_model": "GM LT1 / LT4",
+    "category": "GM / Chevrolet",
+    "product_type": "Plug-in ECU",
+    "ecu_model": "S7D",
+    "manufacturer_sku": "S7D-LT1-LT4-1",
+    "fitment": "GM LT1/LT4 crate engine configurations; 8L90 automatic or manual",
+    "short_description": "A configurable engine-management package for GM LT-series builds, with support for manual and 8L90 automatic transmission applications.",
+    "long_description": "A configurable engine-management package for GM LT-series builds, with support for manual and 8L90 automatic transmission applications. Control of direct injection and high-pressure fuel delivery. Interfaces with the original 8L90 transmission controller. Supports variable cam timing and closed-loop mixture feedback. Professional calibration and application-specific verification are required.",
+    "features": [
+      "Control of direct injection and high-pressure fuel delivery.",
+      "Interfaces with the original 8L90 transmission controller.",
+      "Supports variable cam timing and closed-loop mixture feedback.",
+      "Optional ethanol-content compensation and boost management.",
+      "Calibration logging and configurable engine protection."
+    ],
+    "technical_specifications": {
+      "Direct injection": "Integrated direct injection",
+      "Optional staged injectors": "8 direct + 8 port with X10 or X20 expander",
+      "Logging": "Up to 1 kHz"
+    },
+    "kit_contents": [
+      "S7D ECU",
+      "LT1 adapter harness",
+      "Two NTK lambda sensors"
+    ],
+    "fitment_notes": [
+      "Confirm crate harness, transmission and calibration.",
+      "Additional expander required for the listed 16-injector option."
+    ],
+    "images": [
+      {
+        "path": "images/products/gm-lt1-lt4-s7d.webp",
+        "role": "hardware",
+        "alt": "GM LT1 / LT4 Syvecs ECU hardware",
+        "width": 1284,
+        "height": 869
+      }
+    ],
+    "original_images": [
+      "IMG_5096.png",
+      "IMG_5094.png"
+    ],
+    "price": null,
+    "currency": null,
+    "availability": null,
+    "cta": "Request a quote",
+    "seo_title": "Syvecs GM LT1 / LT4 S7D Plug-in ECU",
+    "seo_description": "A configurable engine-management package for GM LT-series builds, with support for manual and 8L90 automatic transmission applications.",
+    "seo_keywords": [
+      "Syvecs",
+      "S7D",
+      "GM LT1 / LT4",
+      "GM / Chevrolet",
+      "engine management",
+      "motorsport ECU"
+    ],
+    "source_urls": [
+      "https://www.syvecs.com/product/syvecs-s7d-gm-lt1-lt4-plug-in-kit/",
+      "https://www.syvecs.com/plug-and-play-ecu-manuals/"
+    ],
+    "research_date": "2026-12-08",
+    "publication_status": "published",
+    "usage_notice": "Manufacturer specifies off-road use only. Confirm applicable regulations and exact fitment before purchase or installation."
+  },
+  {
+    "id": "gm-lt1-lt4-s7plus",
+    "slug": "gm-lt1-lt4-s7plus",
+    "title": "Syvecs GM LT1 / LT4 S7Plus Plug-in ECU",
+    "brand": "Syvecs",
+    "vehicle_make": "GM / Chevrolet",
+    "vehicle_model": "GM LT1 / LT4",
+    "category": "GM / Chevrolet",
+    "product_type": "Plug-in ECU",
+    "ecu_model": "S7Plus",
+    "manufacturer_sku": "S7Plus-LT1-LT4",
+    "fitment": "GM LT1/LT4 crate engine configurations; 8L90 automatic or manual",
+    "short_description": "A configurable engine-management package for GM LT-series builds, with support for manual and 8L90 automatic transmission applications.",
+    "long_description": "A configurable engine-management package for GM LT-series builds, with support for manual and 8L90 automatic transmission applications. Control of direct injection and high-pressure fuel delivery. Interfaces with the original 8L90 transmission controller. Supports variable cam timing and closed-loop mixture feedback. Professional calibration and application-specific verification are required.",
+    "features": [
+      "Control of direct injection and high-pressure fuel delivery.",
+      "Interfaces with the original 8L90 transmission controller.",
+      "Supports variable cam timing and closed-loop mixture feedback.",
+      "Optional ethanol-content compensation and boost management.",
+      "Calibration logging and configurable engine protection."
+    ],
+    "technical_specifications": {
+      "Direct injection": "External GDI12 driver",
+      "Optional staged injectors": "8 direct + 8 port with X10 or X20 expander",
+      "Logging": "Up to 1 kHz"
+    },
+    "kit_contents": [
+      "S7Plus ECU",
+      "LT1 adapter harness",
+      "Two NTK lambda sensors",
+      "GDI12 driver"
+    ],
+    "fitment_notes": [
+      "Confirm crate harness, transmission and calibration.",
+      "Additional expander required for the listed 16-injector option."
+    ],
+    "images": [
+      {
+        "path": "images/products/gm-lt1-lt4-s7plus.webp",
+        "role": "hardware",
+        "alt": "GM LT1 / LT4 Syvecs ECU hardware",
+        "width": 658,
+        "height": 466
+      }
+    ],
+    "original_images": [
+      "IMG_5095.webp"
+    ],
+    "price": null,
+    "currency": null,
+    "availability": null,
+    "cta": "Request a quote",
+    "seo_title": "Syvecs GM LT1 / LT4 S7Plus Plug-in ECU",
+    "seo_description": "A configurable engine-management package for GM LT-series builds, with support for manual and 8L90 automatic transmission applications.",
+    "seo_keywords": [
+      "Syvecs",
+      "S7Plus",
+      "GM LT1 / LT4",
+      "GM / Chevrolet",
+      "engine management",
+      "motorsport ECU"
+    ],
+    "source_urls": [
+      "https://www.syvecs.com/product/gm-lt1-lt4-plug-in-kit/",
+      "https://www.syvecs.com/plug-and-play-ecu-manuals/"
+    ],
+    "research_date": "2026-12-08",
+    "publication_status": "published",
+    "usage_notice": "Manufacturer specifies off-road use only. Confirm applicable regulations and exact fitment before purchase or installation."
+  },
+  {
+    "id": "audi-r8-gen2-s12",
+    "slug": "audi-r8-gen2-s12",
+    "title": "Syvecs Audi R8 Gen 2 V10 (2016+) S12 Plug-in ECU",
+    "brand": "Syvecs",
+    "vehicle_make": "Audi",
+    "vehicle_model": "Audi R8 Gen 2 V10 (2016+)",
+    "category": "Audi",
+    "product_type": "Plug-in ECU",
+    "ecu_model": "S12",
+    "manufacturer_sku": "S12-R8V1017",
+    "fitment": "Audi R8 Gen 2 V10; manufacturer lists 2016+",
+    "short_description": "A vehicle-specific standalone engine-management kit for the second-generation Audi R8 V10, designed for professional motorsport calibration.",
+    "long_description": "A vehicle-specific standalone engine-management kit for the second-generation Audi R8 V10, designed for professional motorsport calibration. Coordinates engine and transmission-related functions. Supports factory direct injectors and ten supplementary port injectors. Offers configurable cam timing, mixture feedback and data capture. Professional calibration and application-specific verification are required.",
+    "features": [
+      "Coordinates engine and transmission-related functions.",
+      "Supports factory direct injectors and ten supplementary port injectors.",
+      "Offers configurable cam timing, mixture feedback and data capture.",
+      "Monitors transmission temperatures and clutch pressures."
+    ],
+    "technical_specifications": {
+      "ECU": "S12",
+      "Engine": "V10",
+      "Supplementary port injectors supported": 10
+    },
+    "kit_contents": null,
+    "fitment_notes": [
+      "Confirm exact year, market, drivetrain and kit contents. Cruise control is an add-on."
+    ],
+    "images": [
+      {
+        "path": "images/products/audi-r8-gen2-s12.webp",
+        "role": "vehicle_reference",
+        "alt": "Audi R8 Gen 2 V10 (2016+) vehicle fitment illustration",
+        "width": 610,
+        "height": 288
+      }
+    ],
+    "original_images": [
+      "IMG_5097.webp"
+    ],
+    "price": null,
+    "currency": null,
+    "availability": null,
+    "cta": "Request a quote",
+    "seo_title": "Syvecs Audi R8 Gen 2 V10 (2016+) S12 Plug-in ECU",
+    "seo_description": "A vehicle-specific standalone engine-management kit for the second-generation Audi R8 V10, designed for professional motorsport calibration.",
+    "seo_keywords": [
+      "Syvecs",
+      "S12",
+      "Audi R8 Gen 2 V10 (2016+)",
+      "Audi",
+      "engine management",
+      "motorsport ECU"
+    ],
+    "source_urls": [
+      "https://www.syvecs.com/product/r8-gen2-2016-2/",
+      "https://www.syvecs.com/plug-and-play-ecu-manuals/"
+    ],
+    "research_date": "2026-12-08",
+    "publication_status": "published",
+    "usage_notice": "Manufacturer specifies off-road use only. Confirm applicable regulations and exact fitment before purchase or installation."
+  },
+  {
+    "id": "audi-rs3-8y1-s7d",
+    "slug": "audi-rs3-8y1-s7d",
+    "title": "Syvecs Audi RS3 8Y1 Pre-Facelift S7D Plug-in ECU",
+    "brand": "Syvecs",
+    "vehicle_make": "Audi",
+    "vehicle_model": "Audi RS3 8Y1 Pre-Facelift",
+    "category": "Audi",
+    "product_type": "Plug-in ECU",
+    "ecu_model": "S7D",
+    "manufacturer_sku": "S7D-RS38Y!YDF",
+    "fitment": "RS3 8Y1, DNWC 2.5 TFSI, MQB Evo",
+    "short_description": "An integrated engine controller for the Audi RS3 8Y1 Pre-Facelift, developed to connect to the factory electrical system and enable professional calibration.",
+    "long_description": "An integrated engine controller for the Audi RS3 8Y1 Pre-Facelift, developed to connect to the factory electrical system and enable professional calibration. Factory connector integration. Configurable torque and boost management. Supports ethanol blends and fuel-system upgrades when configured. Professional calibration and application-specific verification are required.",
+    "features": [
+      "Factory connector integration.",
+      "Configurable torque and boost management.",
+      "Supports ethanol blends and fuel-system upgrades when configured.",
+      "Diagnostic and logging functions."
+    ],
+    "technical_specifications": {
+      "Engine code": "DNWC",
+      "Platform": "MQB Evo",
+      "Engine": "2.5 TFSI"
+    },
+    "kit_contents": null,
+    "fitment_notes": [
+      "Confirm engine code, market and exact vehicle configuration.",
+      "Manufacturer SKU contains a literal exclamation mark; confirm with supplier before ordering."
+    ],
+    "images": [
+      {
+        "path": "images/products/audi-rs3-8y1-s7d.webp",
+        "role": "vehicle_reference",
+        "alt": "Audi RS3 8Y1 Pre-Facelift vehicle fitment illustration",
+        "width": 621,
+        "height": 345
+      }
+    ],
+    "original_images": [
+      "IMG_5098.webp"
+    ],
+    "price": null,
+    "currency": null,
+    "availability": null,
+    "cta": "Request a quote",
+    "seo_title": "Syvecs Audi RS3 8Y1 Pre-Facelift S7D Plug-in ECU",
+    "seo_description": "An integrated engine controller for the Audi RS3 8Y1 Pre-Facelift, developed to connect to the factory electrical system and enable professional.",
+    "seo_keywords": [
+      "Syvecs",
+      "S7D",
+      "Audi RS3 8Y1 Pre-Facelift",
+      "Audi",
+      "engine management",
+      "motorsport ECU"
+    ],
+    "source_urls": [
+      "https://www.syvecs.com/product/syvecs-audi-rs3-8y1-plug-in-ecu-s7d-pre-facelift/",
+      "https://www.syvecs.com/plug-and-play-ecu-manuals/"
+    ],
+    "research_date": "2026-12-08",
+    "publication_status": "published",
+    "usage_notice": "Manufacturer specifies off-road use only. Confirm applicable regulations and exact fitment before purchase or installation."
+  },
+  {
+    "id": "audi-rs3-8y2-s7d",
+    "slug": "audi-rs3-8y2-s7d",
+    "title": "Syvecs Audi RS3 8Y2 Facelift S7D Plug-in ECU",
+    "brand": "Syvecs",
+    "vehicle_make": "Audi",
+    "vehicle_model": "Audi RS3 8Y2 Facelift",
+    "category": "Audi",
+    "product_type": "Plug-in ECU",
+    "ecu_model": "S7D",
+    "manufacturer_sku": "S7D-RS38Y2DF",
+    "fitment": "RS3 8Y2, DNWC 2.5 TFSI, MQB Evo",
+    "short_description": "An integrated engine controller for the Audi RS3 8Y2 Facelift, developed to connect to the factory electrical system and enable professional calibration.",
+    "long_description": "An integrated engine controller for the Audi RS3 8Y2 Facelift, developed to connect to the factory electrical system and enable professional calibration. Factory connector integration. Configurable torque and boost management. Supports ethanol blends and fuel-system upgrades when configured. Professional calibration and application-specific verification are required.",
+    "features": [
+      "Factory connector integration.",
+      "Configurable torque and boost management.",
+      "Supports ethanol blends and fuel-system upgrades when configured.",
+      "Diagnostic and logging functions."
+    ],
+    "technical_specifications": {
+      "Engine code": "DNWC",
+      "Platform": "MQB Evo",
+      "Engine": "2.5 TFSI"
+    },
+    "kit_contents": null,
+    "fitment_notes": [
+      "Confirm engine code, market and exact vehicle configuration.",
+      "US-market vehicles require MAP sensor SYV-8Y2MAP to replace the SENT sensor."
+    ],
+    "images": [
+      {
+        "path": "images/products/audi-rs3-8y2-s7d.webp",
+        "role": "vehicle_reference",
+        "alt": "Audi RS3 8Y2 Facelift vehicle fitment illustration",
+        "width": 621,
+        "height": 345
+      }
+    ],
+    "original_images": [
+      "IMG_5099.webp"
+    ],
+    "price": null,
+    "currency": null,
+    "availability": null,
+    "cta": "Request a quote",
+    "seo_title": "Syvecs Audi RS3 8Y2 Facelift S7D Plug-in ECU",
+    "seo_description": "An integrated engine controller for the Audi RS3 8Y2 Facelift, developed to connect to the factory electrical system and enable professional calibration.",
+    "seo_keywords": [
+      "Syvecs",
+      "S7D",
+      "Audi RS3 8Y2 Facelift",
+      "Audi",
+      "engine management",
+      "motorsport ECU"
+    ],
+    "source_urls": [
+      "https://www.syvecs.com/product/syvecs-audi-rs3-8y2-plug-in-ecu-s7d-facelift/",
+      "https://www.syvecs.com/plug-and-play-ecu-manuals/"
+    ],
+    "research_date": "2026-12-08",
+    "publication_status": "published",
+    "usage_notice": "Manufacturer specifies off-road use only. Confirm applicable regulations and exact fitment before purchase or installation."
+  },
+  {
+    "id": "lamborghini-huracan-s12",
+    "slug": "lamborghini-huracan-s12",
+    "title": "Syvecs Lamborghini Huracán S12 Plug-in ECU",
+    "brand": "Syvecs",
+    "vehicle_make": "Lamborghini",
+    "vehicle_model": "Lamborghini Huracán",
+    "category": "Lamborghini",
+    "product_type": "Plug-in ECU",
+    "ecu_model": "S12",
+    "manufacturer_sku": "S12-LAMHUR",
+    "fitment": "Huracán platform; exact variant and drivetrain subject to confirmation",
+    "short_description": "A standalone S12 management solution for the Lamborghini Huracán platform, developed to integrate engine control with vehicle systems.",
+    "long_description": "A standalone S12 management solution for the Lamborghini Huracán platform, developed to integrate engine control with vehicle systems. Supports transmission and AWD communication where applicable. Factory direct injection plus ten supplemental port injectors supported. Configurable fuel, cam timing and mixture control. Professional calibration and application-specific verification are required.",
+    "features": [
+      "Supports transmission and AWD communication where applicable.",
+      "Factory direct injection plus ten supplemental port injectors supported.",
+      "Configurable fuel, cam timing and mixture control.",
+      "Clutch and gearbox parameter monitoring."
+    ],
+    "technical_specifications": {
+      "ECU": "S12",
+      "Supplementary port injectors supported": 10
+    },
+    "kit_contents": null,
+    "fitment_notes": [
+      "Confirm exact trim, model year, drivetrain and included hardware. Cruise control add-on."
+    ],
+    "images": [
+      {
+        "path": "images/products/lamborghini-huracan-s12.webp",
+        "role": "vehicle_reference",
+        "alt": "Lamborghini Huracán vehicle fitment illustration",
+        "width": 610,
+        "height": 359
+      }
+    ],
+    "original_images": [
+      "IMG_5100.webp"
+    ],
+    "price": null,
+    "currency": null,
+    "availability": null,
+    "cta": "Request a quote",
+    "seo_title": "Syvecs Lamborghini Huracán S12 Plug-in ECU",
+    "seo_description": "A standalone S12 management solution for the Lamborghini Huracán platform, developed to integrate engine control with vehicle systems.",
+    "seo_keywords": [
+      "Syvecs",
+      "S12",
+      "Lamborghini Huracán",
+      "Lamborghini",
+      "engine management",
+      "motorsport ECU"
+    ],
+    "source_urls": [
+      "https://www.syvecs.com/product/lamborghini-huracan/",
+      "https://www.syvecs.com/plug-and-play-ecu-manuals/"
+    ],
+    "research_date": "2026-12-08",
+    "publication_status": "published",
+    "usage_notice": "Manufacturer specifies off-road use only. Confirm applicable regulations and exact fitment before purchase or installation."
+  },
+  {
+    "id": "mclaren-570",
+    "slug": "mclaren-570",
+    "title": "Syvecs McLaren 570 S7Plus Plug-in ECU",
+    "brand": "Syvecs",
+    "vehicle_make": "McLaren",
+    "vehicle_model": "McLaren 570",
+    "category": "McLaren",
+    "product_type": "Plug-in ECU",
+    "ecu_model": "S7Plus",
+    "manufacturer_sku": "S7Plus-M838T-570",
+    "fitment": "McLaren 570; manufacturer M838T 3.8 L kit family",
+    "short_description": "A model-specific plug-in engine controller for the McLaren 570, offering configurable engine and drivetrain management for specialist builds.",
+    "long_description": "A model-specific plug-in engine controller for the McLaren 570, offering configurable engine and drivetrain management for specialist builds. Supports original and compatible aftermarket turbochargers. Provides torque coordination and transmission clutch monitoring. Offers variable cam timing and selectable calibrations. Professional calibration and application-specific verification are required.",
+    "features": [
+      "Supports original and compatible aftermarket turbochargers.",
+      "Provides torque coordination and transmission clutch monitoring.",
+      "Offers variable cam timing and selectable calibrations.",
+      "Supports up to 16 injector outputs and ethanol-content compensation.",
+      "Factory oil-level sensing and cruise control supported."
+    ],
+    "technical_specifications": {
+      "ECU": "S7Plus",
+      "Injector control": "Up to 16",
+      "Logging rate": "Up to 1 kHz"
+    },
+    "kit_contents": null,
+    "fitment_notes": [
+      "Intake sound generator is not supported, according to manufacturer FAQ.",
+      "Confirm exact variant, harness and calibration; do not substitute another model SKU."
+    ],
+    "images": [
+      {
+        "path": "images/products/mclaren-570.webp",
+        "role": "vehicle_reference",
+        "alt": "McLaren 570 vehicle fitment illustration",
+        "width": 846,
+        "height": 371
+      }
+    ],
+    "original_images": [
+      "IMG_5101.png"
+    ],
+    "price": null,
+    "currency": null,
+    "availability": null,
+    "cta": "Request a quote",
+    "seo_title": "Syvecs McLaren 570 S7Plus Plug-in ECU",
+    "seo_description": "A model-specific plug-in engine controller for the McLaren 570, offering configurable engine and drivetrain management for specialist builds.",
+    "seo_keywords": [
+      "Syvecs",
+      "S7Plus",
+      "McLaren 570",
+      "McLaren",
+      "engine management",
+      "motorsport ECU"
+    ],
+    "source_urls": [
+      "https://www.syvecs.com/product/mclaren-570/",
+      "https://www.syvecs.com/plug-and-play-ecu-manuals/"
+    ],
+    "research_date": "2026-12-08",
+    "publication_status": "published",
+    "usage_notice": "Manufacturer specifies off-road use only. Confirm applicable regulations and exact fitment before purchase or installation."
+  },
+  {
+    "id": "mclaren-600lt",
+    "slug": "mclaren-600lt",
+    "title": "Syvecs McLaren 600LT S7Plus Plug-in ECU",
+    "brand": "Syvecs",
+    "vehicle_make": "McLaren",
+    "vehicle_model": "McLaren 600LT",
+    "category": "McLaren",
+    "product_type": "Plug-in ECU",
+    "ecu_model": "S7Plus",
+    "manufacturer_sku": "S7Plus-M838T-600LT",
+    "fitment": "McLaren 600LT; manufacturer M838T 3.8 L kit family",
+    "short_description": "A model-specific plug-in engine controller for the McLaren 600LT, offering configurable engine and drivetrain management for specialist builds.",
+    "long_description": "A model-specific plug-in engine controller for the McLaren 600LT, offering configurable engine and drivetrain management for specialist builds. Supports original and compatible aftermarket turbochargers. Provides torque coordination and transmission clutch monitoring. Offers variable cam timing and selectable calibrations. Professional calibration and application-specific verification are required.",
+    "features": [
+      "Supports original and compatible aftermarket turbochargers.",
+      "Provides torque coordination and transmission clutch monitoring.",
+      "Offers variable cam timing and selectable calibrations.",
+      "Supports up to 16 injector outputs and ethanol-content compensation.",
+      "Factory oil-level sensing and cruise control supported."
+    ],
+    "technical_specifications": {
+      "ECU": "S7Plus",
+      "Injector control": "Up to 16",
+      "Logging rate": "Up to 1 kHz"
+    },
+    "kit_contents": null,
+    "fitment_notes": [
+      "Intake sound generator is not supported, according to manufacturer FAQ.",
+      "Confirm exact variant, harness and calibration; do not substitute another model SKU."
+    ],
+    "images": [
+      {
+        "path": "images/products/mclaren-600lt.webp",
+        "role": "vehicle_reference",
+        "alt": "McLaren 600LT vehicle fitment illustration",
+        "width": 846,
+        "height": 417
+      }
+    ],
+    "original_images": [
+      "IMG_5101.png"
+    ],
+    "price": null,
+    "currency": null,
+    "availability": null,
+    "cta": "Request a quote",
+    "seo_title": "Syvecs McLaren 600LT S7Plus Plug-in ECU",
+    "seo_description": "A model-specific plug-in engine controller for the McLaren 600LT, offering configurable engine and drivetrain management for specialist builds.",
+    "seo_keywords": [
+      "Syvecs",
+      "S7Plus",
+      "McLaren 600LT",
+      "McLaren",
+      "engine management",
+      "motorsport ECU"
+    ],
+    "source_urls": [
+      "https://www.syvecs.com/product/mclaren-600lt/",
+      "https://www.syvecs.com/plug-and-play-ecu-manuals/"
+    ],
+    "research_date": "2026-12-08",
+    "publication_status": "published",
+    "usage_notice": "Manufacturer specifies off-road use only. Confirm applicable regulations and exact fitment before purchase or installation."
+  },
+  {
+    "id": "mclaren-650s",
+    "slug": "mclaren-650s",
+    "title": "Syvecs McLaren 650S S7Plus Plug-in ECU",
+    "brand": "Syvecs",
+    "vehicle_make": "McLaren",
+    "vehicle_model": "McLaren 650S",
+    "category": "McLaren",
+    "product_type": "Plug-in ECU",
+    "ecu_model": "S7Plus",
+    "manufacturer_sku": "S7Plus-M838T-650S",
+    "fitment": "McLaren 650S; manufacturer M838T 3.8 L kit family",
+    "short_description": "A model-specific plug-in engine controller for the McLaren 650S, offering configurable engine and drivetrain management for specialist builds.",
+    "long_description": "A model-specific plug-in engine controller for the McLaren 650S, offering configurable engine and drivetrain management for specialist builds. Supports original and compatible aftermarket turbochargers. Provides torque coordination and transmission clutch monitoring. Offers variable cam timing and selectable calibrations. Professional calibration and application-specific verification are required.",
+    "features": [
+      "Supports original and compatible aftermarket turbochargers.",
+      "Provides torque coordination and transmission clutch monitoring.",
+      "Offers variable cam timing and selectable calibrations.",
+      "Supports up to 16 injector outputs and ethanol-content compensation.",
+      "Factory oil-level sensing and cruise control supported."
+    ],
+    "technical_specifications": {
+      "ECU": "S7Plus",
+      "Injector control": "Up to 16",
+      "Logging rate": "Up to 1 kHz"
+    },
+    "kit_contents": null,
+    "fitment_notes": [
+      "Intake sound generator is not supported, according to manufacturer FAQ.",
+      "Confirm exact variant, harness and calibration; do not substitute another model SKU."
+    ],
+    "images": [
+      {
+        "path": "images/products/mclaren-650s.webp",
+        "role": "vehicle_reference",
+        "alt": "McLaren 650S vehicle fitment illustration",
+        "width": 846,
+        "height": 436
+      }
+    ],
+    "original_images": [
+      "IMG_5101.png"
+    ],
+    "price": null,
+    "currency": null,
+    "availability": null,
+    "cta": "Request a quote",
+    "seo_title": "Syvecs McLaren 650S S7Plus Plug-in ECU",
+    "seo_description": "A model-specific plug-in engine controller for the McLaren 650S, offering configurable engine and drivetrain management for specialist builds.",
+    "seo_keywords": [
+      "Syvecs",
+      "S7Plus",
+      "McLaren 650S",
+      "McLaren",
+      "engine management",
+      "motorsport ECU"
+    ],
+    "source_urls": [
+      "https://www.syvecs.com/product/mclaren-650s/",
+      "https://www.syvecs.com/plug-and-play-ecu-manuals/"
+    ],
+    "research_date": "2026-12-08",
+    "publication_status": "published",
+    "usage_notice": "Manufacturer specifies off-road use only. Confirm applicable regulations and exact fitment before purchase or installation."
+  },
+  {
+    "id": "mclaren-720s",
+    "slug": "mclaren-720s",
+    "title": "Syvecs McLaren 720S S7Plus Plug-in ECU",
+    "brand": "Syvecs",
+    "vehicle_make": "McLaren",
+    "vehicle_model": "McLaren 720S",
+    "category": "McLaren",
+    "product_type": "Plug-in ECU",
+    "ecu_model": "S7Plus",
+    "manufacturer_sku": "S7plus-M720",
+    "fitment": "McLaren 720S; 720S powertrain",
+    "short_description": "A model-specific plug-in engine controller for the McLaren 720S, offering configurable engine and drivetrain management for specialist builds.",
+    "long_description": "A model-specific plug-in engine controller for the McLaren 720S, offering configurable engine and drivetrain management for specialist builds. Supports original and compatible aftermarket turbochargers. Provides torque coordination and transmission clutch monitoring. Offers variable cam timing and selectable calibrations. Professional calibration and application-specific verification are required.",
+    "features": [
+      "Supports original and compatible aftermarket turbochargers.",
+      "Provides torque coordination and transmission clutch monitoring.",
+      "Offers variable cam timing and selectable calibrations.",
+      "Supports up to 16 injector outputs and ethanol-content compensation.",
+      "Factory oil-level sensing and cruise control supported."
+    ],
+    "technical_specifications": {
+      "ECU": "S7Plus",
+      "Injector control": "Up to 16",
+      "Logging rate": "Up to 1 kHz"
+    },
+    "kit_contents": null,
+    "fitment_notes": [
+      "Intake sound generator is not supported, according to manufacturer FAQ.",
+      "Confirm exact variant, harness and calibration; do not substitute another model SKU."
+    ],
+    "images": [
+      {
+        "path": "images/products/mclaren-720s.webp",
+        "role": "vehicle_reference",
+        "alt": "McLaren 720S vehicle fitment illustration",
+        "width": 1104,
+        "height": 540
+      }
+    ],
+    "original_images": [
+      "IMG_5103.png",
+      "IMG_5102.png"
+    ],
+    "price": null,
+    "currency": null,
+    "availability": null,
+    "cta": "Request a quote",
+    "seo_title": "Syvecs McLaren 720S S7Plus Plug-in ECU",
+    "seo_description": "A model-specific plug-in engine controller for the McLaren 720S, offering configurable engine and drivetrain management for specialist builds.",
+    "seo_keywords": [
+      "Syvecs",
+      "S7Plus",
+      "McLaren 720S",
+      "McLaren",
+      "engine management",
+      "motorsport ECU"
+    ],
+    "source_urls": [
+      "https://www.syvecs.com/product/mclaren-720s/",
+      "https://www.syvecs.com/plug-and-play-ecu-manuals/"
+    ],
+    "research_date": "2026-12-08",
+    "publication_status": "published",
+    "usage_notice": "Manufacturer specifies off-road use only. Confirm applicable regulations and exact fitment before purchase or installation."
+  },
+  {
+    "id": "mclaren-mp4-12c",
+    "slug": "mclaren-mp4-12c",
+    "title": "Syvecs McLaren MP4-12C S7Plus Plug-in ECU",
+    "brand": "Syvecs",
+    "vehicle_make": "McLaren",
+    "vehicle_model": "McLaren MP4-12C",
+    "category": "McLaren",
+    "product_type": "Plug-in ECU",
+    "ecu_model": "S7Plus",
+    "manufacturer_sku": "S7Plus-M838T-MP4",
+    "fitment": "McLaren MP4-12C; manufacturer M838T 3.8 L kit family",
+    "short_description": "A model-specific plug-in engine controller for the McLaren MP4-12C, offering configurable engine and drivetrain management for specialist builds.",
+    "long_description": "A model-specific plug-in engine controller for the McLaren MP4-12C, offering configurable engine and drivetrain management for specialist builds. Supports original and compatible aftermarket turbochargers. Provides torque coordination and transmission clutch monitoring. Offers variable cam timing and selectable calibrations. Professional calibration and application-specific verification are required.",
+    "features": [
+      "Supports original and compatible aftermarket turbochargers.",
+      "Provides torque coordination and transmission clutch monitoring.",
+      "Offers variable cam timing and selectable calibrations.",
+      "Supports up to 16 injector outputs and ethanol-content compensation.",
+      "Factory oil-level sensing and cruise control supported."
+    ],
+    "technical_specifications": {
+      "ECU": "S7Plus",
+      "Injector control": "Up to 16",
+      "Logging rate": "Up to 1 kHz"
+    },
+    "kit_contents": null,
+    "fitment_notes": [
+      "Intake sound generator is not supported, according to manufacturer FAQ.",
+      "Confirm exact variant, harness and calibration; do not substitute another model SKU."
+    ],
+    "images": [
+      {
+        "path": "images/products/mclaren-mp4-12c.webp",
+        "role": "vehicle_reference",
+        "alt": "McLaren MP4-12C vehicle fitment illustration",
+        "width": 1026,
+        "height": 440
+      }
+    ],
+    "original_images": [
+      "IMG_5102.png"
+    ],
+    "price": null,
+    "currency": null,
+    "availability": null,
+    "cta": "Request a quote",
+    "seo_title": "Syvecs McLaren MP4-12C S7Plus Plug-in ECU",
+    "seo_description": "A model-specific plug-in engine controller for the McLaren MP4-12C, offering configurable engine and drivetrain management for specialist builds.",
+    "seo_keywords": [
+      "Syvecs",
+      "S7Plus",
+      "McLaren MP4-12C",
+      "McLaren",
+      "engine management",
+      "motorsport ECU"
+    ],
+    "source_urls": [
+      "https://www.syvecs.com/product/mclaren-mp4-12c/",
+      "https://www.syvecs.com/plug-and-play-ecu-manuals/"
+    ],
+    "research_date": "2026-12-08",
+    "publication_status": "published",
+    "usage_notice": "Manufacturer specifies off-road use only. Confirm applicable regulations and exact fitment before purchase or installation."
+  },
+  {
+    "id": "nissan-skyline-r32-r34-s7i",
+    "slug": "nissan-skyline-r32-r34-s7i",
+    "title": "Syvecs Nissan Skyline GT-R R32/R33/R34 S7i Plug-in ECU",
+    "brand": "Syvecs",
+    "vehicle_make": "Nissan",
+    "vehicle_model": "Nissan Skyline GT-R R32/R33/R34",
+    "category": "Nissan",
+    "product_type": "Plug-in ECU",
+    "ecu_model": "S7i",
+    "manufacturer_sku": "S7i-NGTR2",
+    "fitment": "RB26 Skyline GT-R R32, R33 and R34",
+    "short_description": "A standalone plug-in management system for RB26-powered Nissan Skyline GT-R builds, with flexible calibration and engine monitoring.",
+    "long_description": "A standalone plug-in management system for RB26-powered Nissan Skyline GT-R builds, with flexible calibration and engine monitoring. Supports staged fuel injection and optional electronic throttle control. Configurable boost management and ethanol compensation. Supports added variable valve timing hardware. Professional calibration and application-specific verification are required.",
+    "features": [
+      "Supports staged fuel injection and optional electronic throttle control.",
+      "Configurable boost management and ethanol compensation.",
+      "Supports added variable valve timing hardware.",
+      "High-speed logging and protection strategies."
+    ],
+    "technical_specifications": {
+      "Engine family": "RB26",
+      "Staged injector support": 12,
+      "Logging rate": "Up to 1 kHz"
+    },
+    "kit_contents": null,
+    "fitment_notes": [
+      "NTK wideband sensor is an extra-cost option. Confirm harness and chassis."
+    ],
+    "images": [
+      {
+        "path": "images/products/nissan-skyline-r32-r34-s7i.webp",
+        "role": "vehicle_reference",
+        "alt": "Nissan Skyline GT-R R32/R33/R34 vehicle fitment illustration",
+        "width": 610,
+        "height": 396
+      }
+    ],
+    "original_images": [
+      "IMG_5104.webp"
+    ],
+    "price": null,
+    "currency": null,
+    "availability": null,
+    "cta": "Request a quote",
+    "seo_title": "Syvecs Nissan Skyline GT-R R32/R33/R34 S7i Plug-in ECU",
+    "seo_description": "A standalone plug-in management system for RB26-powered Nissan Skyline GT-R builds, with flexible calibration and engine monitoring.",
+    "seo_keywords": [
+      "Syvecs",
+      "S7i",
+      "Nissan Skyline GT-R R32/R33/R34",
+      "Nissan",
+      "engine management",
+      "motorsport ECU"
+    ],
+    "source_urls": [
+      "https://www.syvecs.com/product/nissan-skyline-r32-r34/",
+      "https://www.syvecs.com/plug-and-play-ecu-manuals/"
+    ],
+    "research_date": "2026-12-08",
+    "publication_status": "published",
+    "usage_notice": "Manufacturer specifies off-road use only. Confirm applicable regulations and exact fitment before purchase or installation."
+  },
+  {
+    "id": "nissan-r35-gtr-2020-s7plus",
+    "slug": "nissan-r35-gtr-2020-s7plus",
+    "title": "Syvecs Nissan GT-R R35 (2020+) S7Plus Plug-in ECU",
+    "brand": "Syvecs",
+    "vehicle_make": "Nissan",
+    "vehicle_model": "Nissan GT-R R35 (2020+)",
+    "category": "Nissan",
+    "product_type": "Plug-in ECU",
+    "ecu_model": "S7Plus",
+    "manufacturer_sku": "S7Plus-NGTR20",
+    "fitment": "Nissan R35 GT-R, 2020+ manufacturer listing",
+    "short_description": "A dedicated engine-management package for later R35 GT-R applications, with configurable performance strategies and vehicle-system integration.",
+    "long_description": "A dedicated engine-management package for later R35 GT-R applications, with configurable performance strategies and vehicle-system integration. Communicates with transmission and four-wheel-drive controllers. Configurable shift and engine torque strategies. Supports ethanol compensation and twin wideband feedback. Professional calibration and application-specific verification are required.",
+    "features": [
+      "Communicates with transmission and four-wheel-drive controllers.",
+      "Configurable shift and engine torque strategies.",
+      "Supports ethanol compensation and twin wideband feedback.",
+      "Data logging and configurable boost management."
+    ],
+    "technical_specifications": {
+      "ECU": "S7Plus",
+      "Manufacturer fitment": "2020+",
+      "Logging rate": "Up to 1 kHz"
+    },
+    "kit_contents": null,
+    "fitment_notes": [
+      "Do not use for 2009–2019 applications without supplier verification; manufacturer lists a separate kit."
+    ],
+    "images": [
+      {
+        "path": "images/products/nissan-r35-gtr-2020-s7plus.webp",
+        "role": "vehicle_reference",
+        "alt": "Nissan GT-R R35 (2020+) vehicle fitment illustration",
+        "width": 1194,
+        "height": 642
+      }
+    ],
+    "original_images": [
+      "IMG_5105.png",
+      "IMG_5106.png"
+    ],
+    "price": null,
+    "currency": null,
+    "availability": null,
+    "cta": "Request a quote",
+    "seo_title": "Syvecs Nissan GT-R R35 (2020+) S7Plus Plug-in ECU",
+    "seo_description": "A dedicated engine-management package for later R35 GT-R applications, with configurable performance strategies and vehicle-system integration.",
+    "seo_keywords": [
+      "Syvecs",
+      "S7Plus",
+      "Nissan GT-R R35 (2020+)",
+      "Nissan",
+      "engine management",
+      "motorsport ECU"
+    ],
+    "source_urls": [
+      "https://www.syvecs.com/product/nissan-r35-gtr-s7plus-2021/",
+      "https://www.syvecs.com/plug-and-play-ecu-manuals/"
+    ],
+    "research_date": "2026-12-08",
+    "publication_status": "published",
+    "usage_notice": "Manufacturer specifies off-road use only. Confirm applicable regulations and exact fitment before purchase or installation."
+  },
+  {
+    "id": "s7plus",
+    "slug": "s7plus",
+    "title": "Syvecs S7Plus Standalone ECU",
+    "brand": "Syvecs",
+    "vehicle_make": null,
+    "vehicle_model": null,
+    "category": "Standalone ECUs",
+    "product_type": "Standalone ECU",
+    "ecu_model": "S7Plus",
+    "manufacturer_sku": "SYV-S7Plus",
+    "fitment": "Custom wire-in installation; application engineering required",
+    "short_description": "An advanced wire-in engine controller for motorsport and complex vehicle integration, combining flexible I/O with network communication and logging.",
+    "long_description": "An advanced wire-in engine controller for motorsport and complex vehicle integration, combining flexible I/O with network communication and logging. Configurable CAN and LIN communication. Electronic throttle and engine-protection capabilities. Direct injection requires external driver and software support; paddle-shift upgrade may be required. Professional calibration and application-specific verification are required.",
+    "features": [
+      "Configurable CAN and LIN communication.",
+      "Electronic throttle and engine-protection capabilities.",
+      "Direct injection requires external driver and software support; paddle-shift upgrade may be required."
+    ],
+    "technical_specifications": {
+      "General inputs": 22,
+      "Low-side injector outputs": 16,
+      "Ignition outputs": 6,
+      "Half bridges": 8,
+      "Wideband inputs": 2,
+      "Knock inputs": 2,
+      "EGT inputs": "1–2",
+      "Logging memory": "64 MB; optional 128 MB",
+      "Supply": "6–20 V",
+      "Connector pins": 94
+    },
+    "kit_contents": null,
+    "fitment_notes": [
+      "Third CAN interface is reserved for custom applications and shares EGT1 resources. Screenshot lists two EGT channels without this caveat."
+    ],
+    "images": [
+      {
+        "path": "images/products/s7plus.webp",
+        "role": "hardware",
+        "alt": "S7Plus Syvecs ECU hardware",
+        "width": 660,
+        "height": 462
+      }
+    ],
+    "original_images": [
+      "IMG_5107.webp"
+    ],
+    "price": null,
+    "currency": null,
+    "availability": null,
+    "cta": "Request a quote",
+    "seo_title": "Syvecs S7Plus Standalone ECU",
+    "seo_description": "An advanced wire-in engine controller for motorsport and complex vehicle integration, combining flexible I/O with network communication and logging.",
+    "seo_keywords": [
+      "Syvecs",
+      "S7Plus",
+      "standalone ECU",
+      "Standalone ECUs",
+      "engine management",
+      "motorsport ECU"
+    ],
+    "source_urls": [
+      "https://www.syvecs.com/product/s7-plus/",
+      "https://www.syvecs.com/ecu-comparison/",
+      "https://www.syvecs.com/general-purpose-ecu-wiring-pinout/"
+    ],
+    "research_date": "2026-12-08",
+    "publication_status": "published",
+    "usage_notice": "Manufacturer specifies off-road use only. Confirm applicable regulations and exact fitment before purchase or installation."
+  },
+  {
+    "id": "s12",
+    "slug": "s12",
+    "title": "Syvecs S12 Standalone ECU",
+    "brand": "Syvecs",
+    "vehicle_make": null,
+    "vehicle_model": null,
+    "category": "Standalone ECUs",
+    "product_type": "Standalone ECU",
+    "ecu_model": "S12",
+    "manufacturer_sku": "SYV-S12",
+    "fitment": "Custom wire-in installation; application engineering required",
+    "short_description": "A flagship high-I/O standalone controller for complex engines, including fully sequential V12 configurations.",
+    "long_description": "A flagship high-I/O standalone controller for complex engines, including fully sequential V12 configurations. Extensive configurable outputs for fuel and ignition. Three full-bridge drivers and network integration. Direct injection requires an external driver and optional software. Professional calibration and application-specific verification are required.",
+    "features": [
+      "Extensive configurable outputs for fuel and ignition.",
+      "Three full-bridge drivers and network integration.",
+      "Direct injection requires an external driver and optional software."
+    ],
+    "technical_specifications": {
+      "General inputs": 28,
+      "Total configurable outputs": 50,
+      "Injector outputs": 24,
+      "Ignition outputs": 12,
+      "Full bridges": 3,
+      "Knock inputs": 4,
+      "Wideband inputs": 2,
+      "EGT inputs": 2,
+      "CAN interfaces": 3,
+      "Logging memory": "Up to 128 MB",
+      "Supply": "6–26 V",
+      "Dimensions": "178 × 160 × 45 mm",
+      "Mass": "670 g",
+      "Connector pins": 121
+    },
+    "kit_contents": null,
+    "fitment_notes": [
+      "Screenshot and manufacturer summary say four lambda inputs; detailed hardware spec and comparison specify two NTK interfaces. Confirm with supplier before advertising four."
+    ],
+    "images": [
+      {
+        "path": "images/products/s12.webp",
+        "role": "hardware",
+        "alt": "S12 Syvecs ECU hardware",
+        "width": 660,
+        "height": 535
+      }
+    ],
+    "original_images": [
+      "IMG_5108.webp"
+    ],
+    "price": null,
+    "currency": null,
+    "availability": null,
+    "cta": "Request a quote",
+    "seo_title": "Syvecs S12 Standalone ECU",
+    "seo_description": "A flagship high-I/O standalone controller for complex engines, including fully sequential V12 configurations.",
+    "seo_keywords": [
+      "Syvecs",
+      "S12",
+      "standalone ECU",
+      "Standalone ECUs",
+      "engine management",
+      "motorsport ECU"
+    ],
+    "source_urls": [
+      "https://www.syvecs.com/product/s12/",
+      "https://www.syvecs.com/ecu-comparison/",
+      "https://www.syvecs.com/general-purpose-ecu-wiring-pinout/"
+    ],
+    "research_date": "2026-12-08",
+    "publication_status": "published",
+    "usage_notice": "Manufacturer specifies off-road use only. Confirm applicable regulations and exact fitment before purchase or installation."
+  },
+  {
+    "id": "s7d-4",
+    "slug": "s7d-4",
+    "title": "Syvecs S7D-4 Standalone ECU",
+    "brand": "Syvecs",
+    "vehicle_make": null,
+    "vehicle_model": null,
+    "category": "Standalone ECUs",
+    "product_type": "Standalone ECU",
+    "ecu_model": "S7D-4",
+    "manufacturer_sku": "SYV-S7D-4",
+    "fitment": "Custom wire-in installation; application engineering required",
+    "short_description": "A standalone controller for modern direct-injection builds requiring four integrated direct-injector channels, with port injection and contemporary network support.",
+    "long_description": "A standalone controller for modern direct-injection builds requiring four integrated direct-injector channels, with port injection and contemporary network support. Integrated direct-injection drivers and pump control. CAN FD and configurable torque control. High-speed logging and configurable protection. Professional calibration and application-specific verification are required.",
+    "features": [
+      "Integrated direct-injection drivers and pump control.",
+      "CAN FD and configurable torque control.",
+      "High-speed logging and configurable protection."
+    ],
+    "technical_specifications": {
+      "Integrated DI channels": 4,
+      "DI pump outputs": 2,
+      "General inputs": 22,
+      "Low-side injector outputs": 12,
+      "Ignition outputs": 4,
+      "Wideband inputs": 2,
+      "Knock inputs": 2,
+      "EGT inputs": 2,
+      "CAN interfaces": 3,
+      "Logging memory": "64 MB; optional 128 MB",
+      "Connector pins": 120,
+      "Supply": "6–20 V"
+    },
+    "kit_contents": null,
+    "fitment_notes": [
+      "Product introduction incorrectly refers to eight DI channels; manufacturer comparison identifies four for this model. Confirm injector compatibility."
+    ],
+    "images": [
+      {
+        "path": "images/products/s7d-4.webp",
+        "role": "hardware",
+        "alt": "S7D-4 Syvecs ECU hardware",
+        "width": 1104,
+        "height": 815
+      }
+    ],
+    "original_images": [
+      "IMG_5109.png"
+    ],
+    "price": null,
+    "currency": null,
+    "availability": null,
+    "cta": "Request a quote",
+    "seo_title": "Syvecs S7D-4 Standalone ECU",
+    "seo_description": "A standalone controller for modern direct-injection builds requiring four integrated direct-injector channels, with port injection and contemporary.",
+    "seo_keywords": [
+      "Syvecs",
+      "S7D-4",
+      "standalone ECU",
+      "Standalone ECUs",
+      "engine management",
+      "motorsport ECU"
+    ],
+    "source_urls": [
+      "https://www.syvecs.com/product/syvecs-s7d-4-direct-injection-stand-alone-ecu/",
+      "https://www.syvecs.com/ecu-comparison/",
+      "https://www.syvecs.com/general-purpose-ecu-wiring-pinout/"
+    ],
+    "research_date": "2026-12-08",
+    "publication_status": "published",
+    "usage_notice": "Manufacturer specifies off-road use only. Confirm applicable regulations and exact fitment before purchase or installation."
+  },
+  {
+    "id": "s-gdi4",
+    "slug": "s-gdi4",
+    "title": "Syvecs S-GDI4 Standalone ECU",
+    "brand": "Syvecs",
+    "vehicle_make": null,
+    "vehicle_model": null,
+    "category": "Standalone ECUs",
+    "product_type": "Standalone ECU",
+    "ecu_model": "S-GDI4",
+    "manufacturer_sku": "SYV-GDI4",
+    "fitment": "Custom wire-in installation; application engineering required",
+    "short_description": "A standalone engine-management unit for four-cylinder gasoline direct-injection applications, based on the Syvecs S8 architecture with integrated injector drivers.",
+    "long_description": "A standalone engine-management unit for four-cylinder gasoline direct-injection applications, based on the Syvecs S8 architecture with integrated injector drivers. Direct injector control without separate driver for compatible applications. Wideband mixture and knock monitoring. CAN communication and onboard data capture. Professional calibration and application-specific verification are required.",
+    "features": [
+      "Direct injector control without separate driver for compatible applications.",
+      "Wideband mixture and knock monitoring.",
+      "CAN communication and onboard data capture."
+    ],
+    "technical_specifications": {
+      "Integrated DI channels": 4,
+      "DI pump outputs": 1,
+      "General inputs": 24,
+      "Low-side injector outputs": 12,
+      "Ignition outputs": 4,
+      "Half bridges": 4,
+      "Wideband inputs": 2,
+      "Knock inputs": 2,
+      "EGT inputs": 2,
+      "CAN interfaces": 2,
+      "Logging memory": "Up to 64 MB",
+      "Connector pins": 88,
+      "Supply": "6–20 V",
+      "Dimensions": "178 × 122 × 36 mm"
+    },
+    "kit_contents": null,
+    "fitment_notes": [
+      "Manufacturer also calls this the SDI; retain catalog name S-GDI4. Verify injector types."
+    ],
+    "images": [
+      {
+        "path": "images/products/s-gdi4.webp",
+        "role": "hardware",
+        "alt": "S-GDI4 Syvecs ECU hardware",
+        "width": 660,
+        "height": 537
+      }
+    ],
+    "original_images": [
+      "IMG_5110.webp"
+    ],
+    "price": null,
+    "currency": null,
+    "availability": null,
+    "cta": "Request a quote",
+    "seo_title": "Syvecs S-GDI4 Standalone ECU",
+    "seo_description": "A standalone engine-management unit for four-cylinder gasoline direct-injection applications, based on the Syvecs S8 architecture with integrated injector.",
+    "seo_keywords": [
+      "Syvecs",
+      "S-GDI4",
+      "standalone ECU",
+      "Standalone ECUs",
+      "engine management",
+      "motorsport ECU"
+    ],
+    "source_urls": [
+      "https://www.syvecs.com/product/syv-gdi4/",
+      "https://www.syvecs.com/ecu-comparison/",
+      "https://www.syvecs.com/general-purpose-ecu-wiring-pinout/"
+    ],
+    "research_date": "2026-12-08",
+    "publication_status": "published",
+    "usage_notice": "Manufacturer specifies off-road use only. Confirm applicable regulations and exact fitment before purchase or installation."
+  },
+  {
+    "id": "s7d-8",
+    "slug": "s7d-8",
+    "title": "Syvecs S7D-8 Standalone ECU",
+    "brand": "Syvecs",
+    "vehicle_make": null,
+    "vehicle_model": null,
+    "category": "Standalone ECUs",
+    "product_type": "Standalone ECU",
+    "ecu_model": "S7D-8",
+    "manufacturer_sku": "SYV-S7D-8",
+    "fitment": "Custom wire-in installation; application engineering required",
+    "short_description": "A standalone engine-management controller for applications requiring up to eight integrated direct-injection channels and flexible port-injection support.",
+    "long_description": "A standalone engine-management controller for applications requiring up to eight integrated direct-injection channels and flexible port-injection support. Integrated direct-injector drivers and high-pressure pump management. CAN FD and torque-based engine control. Onboard logging and customizable safeguards. Professional calibration and application-specific verification are required.",
+    "features": [
+      "Integrated direct-injector drivers and high-pressure pump management.",
+      "CAN FD and torque-based engine control.",
+      "Onboard logging and customizable safeguards."
+    ],
+    "technical_specifications": {
+      "Integrated DI channels": 8,
+      "DI pump outputs": 2,
+      "General inputs": 22,
+      "Low-side injector outputs": 8,
+      "Ignition outputs": 4,
+      "Wideband inputs": 2,
+      "Knock inputs": 2,
+      "EGT inputs": 2,
+      "CAN interfaces": 3,
+      "Logging memory": "64 MB; optional 128 MB",
+      "Connector pins": 120,
+      "Supply": "6–20 V"
+    },
+    "kit_contents": null,
+    "fitment_notes": [
+      "Four dedicated ignition outputs per comparison; eight DI channels does not imply eight dedicated ignition outputs. Verify hardware allocation for intended engine."
+    ],
+    "images": [
+      {
+        "path": "images/products/s7d-8.webp",
+        "role": "hardware",
+        "alt": "S7D-8 Syvecs ECU hardware",
+        "width": 660,
+        "height": 546
+      }
+    ],
+    "original_images": [
+      "IMG_5111.webp"
+    ],
+    "price": null,
+    "currency": null,
+    "availability": null,
+    "cta": "Request a quote",
+    "seo_title": "Syvecs S7D-8 Standalone ECU",
+    "seo_description": "A standalone engine-management controller for applications requiring up to eight integrated direct-injection channels and flexible port-injection support.",
+    "seo_keywords": [
+      "Syvecs",
+      "S7D-8",
+      "standalone ECU",
+      "Standalone ECUs",
+      "engine management",
+      "motorsport ECU"
+    ],
+    "source_urls": [
+      "https://www.syvecs.com/product/syvecs-s7d-8-direct-injection-stand-alone-ecu/",
+      "https://www.syvecs.com/ecu-comparison/",
+      "https://www.syvecs.com/general-purpose-ecu-wiring-pinout/"
+    ],
+    "research_date": "2026-12-08",
+    "publication_status": "published",
+    "usage_notice": "Manufacturer specifies off-road use only. Confirm applicable regulations and exact fitment before purchase or installation."
+  }
+]

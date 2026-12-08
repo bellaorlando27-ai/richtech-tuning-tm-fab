@@ -1,3 +1,4 @@
+import './build-syvecs.mjs';
 import { access } from "node:fs/promises";
 import { join } from "node:path";
 
